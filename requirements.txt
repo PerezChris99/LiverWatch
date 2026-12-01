@@ -30,7 +30,7 @@ psycopg2-binary>=2.9.13
 # Development fallback: SQLite is built-in
 
 # ---- Cache & Task Queue ----
-redis>=5.0.0
+redis>=8.2.0
 celery>=5.7.0
 flower>=2.2.0          # Celery task monitor (optional)
 
