@@ -20,7 +20,7 @@ email-validator>=2.4.0
 # ---- Web / WSGI ----
 werkzeug>=3.1.9
 Jinja2>=3.1.6
-gunicorn>=26.2.0
+gunicorn>=27.0.1
 
 # ---- Database ----
 SQLAlchemy>=2.1.9
