@@ -66,7 +66,7 @@ google-generativeai>=0.8.6
 google-genai>=3.6.1
 
 # HTTP async clients
-httpx>=0.28.1
+httpx>=0.29.0
 aiohttp>=3.14.5
 
 # ==========================================
