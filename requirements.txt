@@ -63,7 +63,7 @@ structlog>=26.1.0           # Structured logging
 # Google Agent Development Kit
 google-adk>=2.13.0
 google-generativeai>=0.8.6
-google-genai>=2.28.0
+google-genai>=3.6.1
 
 # HTTP async clients
 httpx>=0.28.1
