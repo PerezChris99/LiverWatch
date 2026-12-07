@@ -37,7 +37,7 @@ flower>=2.2.0          # Celery task monitor (optional)
 # ---- Security ----
 PyJWT>=2.15.1
 itsdangerous>=2.2.0
-cryptography>=50.0.2   # Fernet encryption for PII fields
+cryptography>=51.0.1   # Fernet encryption for PII fields
 
 # ---- Utilities ----
 python-dotenv>=1.2.4
