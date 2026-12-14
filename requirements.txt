@@ -23,7 +23,7 @@ Jinja2>=3.1.6
 gunicorn>=27.0.1
 
 # ---- Database ----
-SQLAlchemy>=2.1.9
+SQLAlchemy>=2.1.10
 alembic>=1.20.1
 # Production: PostgreSQL
 psycopg2-binary>=2.9.13
